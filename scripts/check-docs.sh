@@ -11,7 +11,7 @@ for path in AGENTS.md docs/PRODUCT.md docs/ARCHITECTURE.md docs/decisions; do
   [[ -e "$root/$path" ]] || err "missing $path"
 done
 
-# docs/templates/ holds boilerplate in vAgents; research/ is history, not guidance.
+# docs/templates/ holds boilerplate; research/ is history, not guidance.
 docs="$(find "$root/docs" -name '*.md' -not -path '*/templates/*' -not -path '*/research/*' 2>/dev/null)"
 
 while IFS= read -r file; do
